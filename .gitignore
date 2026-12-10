@@ -1,0 +1,17 @@
+# Earth Engine exports and local data (UNOSAT labels are not redistributed here)
+*.tif
+*.tiff
+*.geojson
+*.csv
+*.shp
+*.shx
+*.dbf
+*.prj
+*.cpg
+*.zip
+
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
